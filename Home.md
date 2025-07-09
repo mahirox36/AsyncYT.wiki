@@ -24,5 +24,5 @@ asyncio.run(main())
 
 ---
 
-See [Installation](./installation.md) to get started, or [Usage](./usage.md) for more details.
+See [Installation](./installation.md) to get started, or [Usage](./usage) for more details.
 
