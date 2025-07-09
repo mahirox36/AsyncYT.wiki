@@ -21,4 +21,4 @@ To force re-download of yt-dlp/ffmpeg, delete the `bin/` folder in your project 
 
 ---
 
-Next: [Usage](./usage.md)
+Next: [Usage](./usage)
