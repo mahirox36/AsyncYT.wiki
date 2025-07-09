@@ -5,6 +5,7 @@ The main class for all operations.
 ### Methods
 
 - `await setup_binaries()` – Download yt-dlp and ffmpeg if needed.
+- `await setup_binaries_generator()` – Download yt-dlp and ffmpeg if needed with yield SetupProgress.
 - `await get_video_info(url: str) -> VideoInfo` – Get info about a video.
 - `await download(url: str, config: DownloadConfig = None, progress_callback = None) -> str` – Download a video.
 - `await search(query: str, max_results: int = 10) -> List[VideoInfo]` – Search YouTube.
@@ -20,7 +21,7 @@ Configuration for downloads. See [Configuration](./config.md) for all options.
 ## Models
 
 - `VideoInfo` – Video metadata.
-- `DownloadProgress` – Progress info for downloads.
+- `DownloadProgress`, `SetupProgress` – Progress info for downloads.
 - `DownloadRequest`, `SearchRequest`, `PlaylistRequest` – Request models for API endpoints.
 - `DownloadResponse`, `SearchResponse`, `PlaylistResponse`, `HealthResponse` – Response models.
 
