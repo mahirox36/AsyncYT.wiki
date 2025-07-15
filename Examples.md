@@ -40,7 +40,8 @@ downloader = Downloader()
 async def main():
     await downloader.setup_binaries()
     files = await downloader.download_playlist('https://www.youtube.com/playlist?list=PL12345')
-    print(files)
+    for file in files:
+        print(file)
 
 asyncio.run(main())
 ```
