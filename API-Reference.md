@@ -7,11 +7,10 @@ The main class for all operations.
 - `await setup_binaries()` – Download yt-dlp and ffmpeg if needed.
 - `await setup_binaries_generator() -> AsyncGenerator[SetupProgress, Any]` – Download yt-dlp and ffmpeg if needed with yield SetupProgress.
 - `await get_video_info(url: str) -> VideoInfo` – Get info about a video.
-- `await download(url: str, config: DownloadConfig = None, progress_callback = None) -> str` – Download a video.
-- `await search(query: str, max_results: int = 10) -> List[VideoInfo]` – Search YouTube.
-- `await download_with_response(request: DownloadRequest, progress_callback = None) -> DownloadResponse` – Download with API-style response.
-- `await search_with_response(request: SearchRequest) -> SearchResponse` – Search with API-style response.
-- `await download_playlist_with_response(request: PlaylistRequest, progress_callback = None) -> PlaylistResponse` – Download a playlist with API-style response.
+- `await download(url: str, config: DownloadConfig = None, request: DownloadRequest, progress_callback = None) -> str` – Download a video.
+- `await download_with_response(request: DownloadRequest, url: str, config: DownloadConfig = None, progress_callback = None) -> DownloadResponse` – Download with API-style response.
+- `await search(request: SearchRequest) -> SearchResponse` – Search with API-style response.
+- `await download_playlist(request: PlaylistRequest, progress_callback = None) -> PlaylistResponse` – Download a playlist with API-style response.
 - `await health_check() -> HealthResponse` – Check if binaries are available.
 
 ## DownloadConfig
