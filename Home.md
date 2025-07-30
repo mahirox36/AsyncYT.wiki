@@ -8,10 +8,10 @@ A YouTube downloader that’s cute, clean, and async from top to bottom!
 ## Quickstart
 
 ```py
-from asyncyt import Downloader
+from asyncyt import AsyncYT
 import asyncio
 
-downloader = Downloader()
+downloader = AsyncYT()
 
 async def main():
     await downloader.setup_binaries()
