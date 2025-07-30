@@ -1,10 +1,10 @@
 ## Download a Video
 
 ```py
-from asyncyt import Downloader
+from asyncyt import AsyncYT
 import asyncio
 
-downloader = Downloader()
+downloader = AsyncYT()
 
 async def main():
     await downloader.setup_binaries()
@@ -16,10 +16,10 @@ asyncio.run(main())
 ## Download with Custom Config
 
 ```py
-from asyncyt import Downloader, DownloadConfig
+from asyncyt import AsyncYT, DownloadConfig
 import asyncio
 
-downloader = Downloader()
+downloader = AsyncYT()
 config = DownloadConfig(quality='720p', extract_audio=True, audio_format='mp3')
 
 async def main():
@@ -32,10 +32,10 @@ asyncio.run(main())
 ## Download Playlist
 
 ```py
-from asyncyt import Downloader
+from asyncyt import AsyncYT
 import asyncio
 
-downloader = Downloader()
+downloader = AsyncYT()
 
 async def main():
     await downloader.setup_binaries()
@@ -49,10 +49,10 @@ asyncio.run(main())
 ## Search and Download First Result
 
 ```py
-from asyncyt import Downloader
+from asyncyt import AsyncYT
 import asyncio
 
-downloader = Downloader()
+downloader = AsyncYT()
 
 async def main():
     await downloader.setup_binaries()
