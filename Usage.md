@@ -3,10 +3,10 @@ AsyncYT is fully async and easy to use. Here are the basics:
 ## Basic Download
 
 ```py
-from asyncyt import Downloader
+from asyncyt import AsyncYT
 import asyncio
 
-downloader = Downloader()
+downloader = AsyncYT()
 
 async def main():
     await downloader.setup_binaries()
