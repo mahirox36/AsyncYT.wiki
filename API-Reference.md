@@ -1,4 +1,4 @@
-## Downloader
+## AsyncYT
 
 The main class for all operations.
 
